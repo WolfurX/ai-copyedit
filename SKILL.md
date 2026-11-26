@@ -3,7 +3,7 @@ name: ai-copyedit
 description: Strip AI-writing tells and bring the writer's own voice forward without inventing one. Use when writing or reviewing prose a person will judge (decks, proposals, emails, replies, captions, docs), when asked to humanize or de-AI a text, or when asked whether a text reads as AI. Covers 56 patterns with before and after examples, plus a detect-only audit mode. Works in any language by writing natively instead of translating from English, and applies its English grammar and typography rules only to English.
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.1.1"
 ---
 
 # AI copyedit: remove AI writing patterns
@@ -396,7 +396,7 @@ Bold applied by habit means nothing stands out. Strip it, except for a glossary 
 
 ### 45. Inline-header vertical lists
 Watch for: list items that open with a bolded label and colon, then restate the label ("**Performance:** Performance has been enhanced...").
-Fold the list into prose, or keep a plain list when the items are genuinely parallel.
+Fold the list into prose, or keep a plain list when the items are genuinely parallel. Folding must not build a wall: if the prose runs past about 100 words or buries a decision the reader has to act on, split it, or keep the parallel facts in a table or a plain numbered list. In a rendered document, [document-design](https://github.com/WolfurX/document-design)'s "Page 1 has to scan" sets the caps for page 1.
 > Before: - **User Experience:** The user experience has been significantly improved with a new interface. / - **Performance:** Performance has been enhanced through optimized algorithms.
 > After: The update adds a new interface and improves performance through optimized algorithms.
 

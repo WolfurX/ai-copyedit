@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.1 (2026-11-27)
+
+- Inline-header lists (45): folding a list into prose must not build a wall of text. Past about
+  100 words, or when a decision gets buried, split the paragraph or keep the facts in a table or
+  numbered list. Points to document-design's new Page 1 has to scan.
+
 ## 2.1.0 (2026-11-17)
 
 Existing patterns catch more forms of the same habits. The count stays at 56.
